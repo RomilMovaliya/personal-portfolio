@@ -91,7 +91,7 @@ export default function Hero() {
           </a>
 
           <a
-            href="https://github.com/romil-movaliya"
+            href="https://github.com/romilmovaliya"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900/80 hover:bg-slate-800 border border-slate-800 hover:border-slate-700 text-slate-300 hover:text-white text-xs font-medium backdrop-blur-sm transition-all duration-200 shadow-sm"
